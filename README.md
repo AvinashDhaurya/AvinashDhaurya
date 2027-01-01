@@ -1,42 +1,40 @@
 # Hi, I'm Avinash Kumar 👋
 
-**Ph.D. Scholar in Computer Science & Engineering | AI/ML Researcher | Python & Java Developer**
+**AI/ML Developer | Python & Java | NLP & Multimodal AI | Data Science**
 
-I am a research scholar at MNNIT Allahabad, India, exploring artificial intelligence for mental health, natural language processing and affective computing. My interests span reproducible machine learning, representation learning and multimodal analysis.
+I build practical AI-powered applications, machine learning pipelines, and intelligent tools that solve real-world problems. My focus is on reliable software, reproducible model evaluation, clear documentation, and privacy-aware design.
 
-## Research interests
+## What I build
 
-- **Natural language processing:** text classification, embeddings, transformers and sentiment analysis
-- **Machine learning:** ensemble learning, genetic algorithms, model evaluation and optimization
-- **Multimodal AI:** speech, text and visual signals for affective computing
-- **Responsible AI:** explainability, reproducibility and privacy-aware research
+- **AI applications:** document assistants, intelligent search, text classification, and automation tools.
+- **Machine learning:** classification, ensemble learning, model optimization, evaluation, and explainability.
+- **Natural language processing:** text preprocessing, TF-IDF, Word2Vec, BERT, transformers, and retrieval.
+- **Multimodal AI:** text, audio, and visual data processing.
+- **Software development:** Python and Java applications, REST APIs, interactive dashboards, and deployable prototypes.
 
 ## Technical toolkit
 
 | Area | Technologies & methods |
 | --- | --- |
-| Programming | Python, Java |
-| Machine learning | scikit-learn, classification, voting, stacking, genetic algorithms |
-| NLP | TF-IDF, Word2Vec, BERT, transformer-based embeddings |
-| Research computing | Google Colab, Jupyter, data preprocessing, visualization, statistical evaluation |
-| Scientific writing | LaTeX, Overleaf, experimental documentation |
+| Languages | Python, Java |
+| Machine learning | scikit-learn, SVM, random forests, ensemble learning, genetic algorithms |
+| NLP & deep learning | TF-IDF, Word2Vec, BERT, LSTM, transformer-based embeddings |
+| Application development | FastAPI, Streamlit, REST APIs, HTML, CSS, JavaScript |
+| Data analysis | Data preprocessing, model evaluation, visualization, Jupyter, Google Colab |
+| Developer tools | Git, GitHub, automated testing, Docker configuration, technical documentation |
 
-## Featured project
+## Featured projects
 
-- [**Depression Detector App**](https://github.com/AvinashDhaurya/depression-detector-app) — an early Python project exploring depression-related text classification. For research and educational purposes; not a clinical diagnostic tool.
+| Project | Description | Status |
+| --- | --- | --- |
+| [Dhaurya AI Document Assistant](https://github.com/AvinashDhaurya/dhaurya-document-assistant) | PDF and text retrieval, source-grounded answers, extractive summaries, and Markdown export without paid AI APIs. | MVP — repository upload in progress |
+| [Depression Detector App](https://github.com/AvinashDhaurya/depression-detector-app) | Streamlit NLP prototype for depression-related text classification. Demonstration only; not a clinical diagnostic tool. | Prototype |
 
-## Academic milestones
+## Services & collaboration
 
-- Ph.D. scholar, Department of Computer Science & Engineering, MNNIT Allahabad
-- UGC-NET qualified three times, including JRF
-- GATE qualified
-
-## Portfolio direction
-
-I am building reproducible demonstration projects in NLP, machine learning, speech analysis and AI-assisted research workflows. Public repositories will use shareable code and appropriate data; unpublished research and restricted datasets are not part of this portfolio.
+Open to discussing freelance AI/ML development, Python automation, NLP solutions, data analysis, and custom application prototypes. I aim to deliver functional solutions with clear scope, maintainable code, and useful documentation.
 
 ## Connect
 
-[LinkedIn — Avinash Kumar](https://www.linkedin.com/in/avinash-kumar-dhaurya) · [GitHub repositories](https://github.com/AvinashDhaurya?tab=repositories)
-
-I welcome conversations about AI/ML development, research collaboration and technical learning.
+- [LinkedIn — Avinash Kumar](https://www.linkedin.com/in/avinash-kumar-dhaurya)
+- [Explore my GitHub repositories](https://github.com/AvinashDhaurya?tab=repositories)
