@@ -28,6 +28,8 @@ I build practical AI-powered applications, machine learning pipelines, and intel
 | Project | Description | Status |
 | --- | --- | --- |
 | [Dhaurya AI Document Assistant](https://github.com/AvinashDhaurya/dhaurya-document-assistant) | PDF and text retrieval, source-grounded answers, extractive summaries, and Markdown export without paid AI APIs. | MVP v0.1 — [Live demo](https://avinashdhaurya.github.io/dhaurya-document-assistant/) (browser-local) |
+| [Dhaurya Python Automation Toolkit](https://github.com/AvinashDhaurya/dhaurya-python-automation) | CSV and Excel cleaning, merging, reporting and safe batch file renaming. Python CLI and browser-local demo. | MVP — [Live demo](https://avinashdhaurya.github.io/dhaurya-python-automation/) |
+| [Dhaurya NLP Analytics Dashboard](https://github.com/AvinashDhaurya/dhaurya-nlp-analytics) | Text classification, stratified holdout evaluation, per-class metrics and scikit-learn model comparison. | MVP — [Live demo](https://avinashdhaurya.github.io/dhaurya-nlp-analytics/) |
 | [Depression Detector App](https://github.com/AvinashDhaurya/depression-detector-app) | Streamlit NLP prototype for depression-related text classification. Demonstration only; not a clinical diagnostic tool. | Prototype |
 
 ## Services & collaboration
